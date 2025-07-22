@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+google-generativeai
+matplotlib
+sse-starlette
+python-dotenv
